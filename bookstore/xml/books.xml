@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    books.xml - BookVault Online Store
+    4 Categories x 3 Books = 12 Books Total
+    No Children's Books category
+-->
+<books>
+
+    <!-- ===== ENGLISH STORY BOOKS ===== -->
+    <book>
+        <id>1</id>
+        <title>The Great Gatsby</title>
+        <author>F. Scott Fitzgerald</author>
+        <price>1079</price>
+        <category>English Story Books</category>
+        <rating>4.5</rating>
+        <image>php/cover.php?id=1</image>
+        <description>A story of wealth, love, and the American Dream in the Roaring Twenties. A timeless classic of American literature.</description>
+    </book>
+    <book>
+        <id>2</id>
+        <title>To Kill a Mockingbird</title>
+        <author>Harper Lee</author>
+        <price>1239</price>
+        <category>English Story Books</category>
+        <rating>5.0</rating>
+        <image>php/cover.php?id=2</image>
+        <description>A powerful novel about racial injustice and the loss of innocence in the American South. A Pulitzer Prize winner.</description>
+    </book>
+    <book>
+        <id>3</id>
+        <title>Pride and Prejudice</title>
+        <author>Jane Austen</author>
+        <price>829</price>
+        <category>English Story Books</category>
+        <rating>4.7</rating>
+        <image>php/cover.php?id=3</image>
+        <description>The witty and romantic story of Elizabeth Bennet and Mr. Darcy. One of the greatest novels in English literature.</description>
+    </book>
+
+    <!-- ===== MOTIVATIONAL AND POSITIVE THINKING ===== -->
+    <book>
+        <id>4</id>
+        <title>Atomic Habits</title>
+        <author>James Clear</author>
+        <price>1489</price>
+        <category>Motivational and Positive Thinking</category>
+        <rating>4.9</rating>
+        <image>php/cover.php?id=4</image>
+        <description>Proven strategies to build good habits and break bad ones for lasting change. The number one self-improvement book.</description>
+    </book>
+    <book>
+        <id>5</id>
+        <title>The Alchemist</title>
+        <author>Paulo Coelho</author>
+        <price>1119</price>
+        <category>Motivational and Positive Thinking</category>
+        <rating>4.7</rating>
+        <image>php/cover.php?id=5</image>
+        <description>An inspiring journey of a young shepherd pursuing his Personal Legend. A life-changing book read by millions worldwide.</description>
+    </book>
+    <book>
+        <id>6</id>
+        <title>Think and Grow Rich</title>
+        <author>Napoleon Hill</author>
+        <price>799</price>
+        <category>Motivational and Positive Thinking</category>
+        <rating>4.6</rating>
+        <image>php/cover.php?id=6</image>
+        <description>The classic guide to achieving wealth and success through the power of positive thinking and definite purpose.</description>
+    </book>
+
+    <!-- ===== ENGINEERING BOOKS ===== -->
+    <book>
+        <id>7</id>
+        <title>Engineering Mathematics</title>
+        <author>B.S. Grewal</author>
+        <price>1299</price>
+        <category>Engineering Books</category>
+        <rating>4.8</rating>
+        <image>php/cover.php?id=7</image>
+        <description>The most widely used engineering mathematics textbook in India. Covers all topics for BE/BTech examinations.</description>
+    </book>
+    <book>
+        <id>8</id>
+        <title>Data Structures and Algorithms</title>
+        <author>Narasimha Karumanchi</author>
+        <price>1199</price>
+        <category>Engineering Books</category>
+        <rating>4.7</rating>
+        <image>php/cover.php?id=8</image>
+        <description>Master data structures and algorithms with clear explanations and 700 plus problems. Essential for CSE students.</description>
+    </book>
+    <book>
+        <id>9</id>
+        <title>Principles of Electronics</title>
+        <author>V.K. Mehta</author>
+        <price>1149</price>
+        <category>Engineering Books</category>
+        <rating>4.5</rating>
+        <image>php/cover.php?id=9</image>
+        <description>A comprehensive textbook for ECE students covering semiconductors, circuits, amplifiers, and digital electronics.</description>
+    </book>
+
+    <!-- ===== PROGRAMMING AND TECHNOLOGY ===== -->
+    <book>
+        <id>10</id>
+        <title>Python Crash Course</title>
+        <author>Eric Matthes</author>
+        <price>1549</price>
+        <category>Programming and Technology</category>
+        <rating>4.9</rating>
+        <image>php/cover.php?id=10</image>
+        <description>The world best-selling Python book. Learn Python fast with hands-on projects including web apps, games, and data visualization.</description>
+    </book>
+    <book>
+        <id>11</id>
+        <title>Head First Java</title>
+        <author>Kathy Sierra and Bert Bates</author>
+        <price>1499</price>
+        <category>Programming and Technology</category>
+        <rating>4.7</rating>
+        <image>php/cover.php?id=11</image>
+        <description>The most fun and engaging way to learn Java. Uses visuals, puzzles, and real-world examples to teach OOP concepts clearly.</description>
+    </book>
+    <book>
+        <id>12</id>
+        <title>Clean Code</title>
+        <author>Robert C. Martin</author>
+        <price>1799</price>
+        <category>Programming and Technology</category>
+        <rating>4.8</rating>
+        <image>php/cover.php?id=12</image>
+        <description>Learn how to write readable, maintainable, and professional code. A must-read for every software developer and engineer.</description>
+    </book>
+
+</books>
